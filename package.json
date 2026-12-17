@@ -1,0 +1,35 @@
+{
+  "name": "lomdot-analytics-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Receives lomda attempt, answer, lomda and user records from Moodle and the main app, and saves them to MongoDB for Tableau.",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "rimraf dist && tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/supertest": "^7.2.1",
+    "mongodb-memory-server": "^12.0.0",
+    "rimraf": "^6.1.5",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
